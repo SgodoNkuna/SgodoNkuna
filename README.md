@@ -1,16 +1,53 @@
-## Hi there 👋
+# Hi, I'm Wisani Nkuna 👋
 
-<!--
-**SgodoNkuna/SgodoNkuna** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**IT Graduate · Digital Entrepreneur · Provincial Athlete · Bloemfontein, SA**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🏢 **Founder & Director** — [Lusandla Marketing (Pty) Ltd](https://SgodoNkuna.github.io) · Registered digital agency, Bloemfontein  
+🎓 **Extended National Diploma in IT** · Central University of Technology · Graduating 2026  
+☁️ **Microsoft Certified: Azure Fundamentals** · June 2026 · [Verify](https://learn.microsoft.com/api/credentials/share/en-us/Wisaninkunaa-5474/B3182BABC30C3F27?sharingId=FB1E93282AF57718)  
+💻 Built **CUT Athletiq** — sports performance platform for CUT's Sports Department  
+🏀 **CUT Basketball Captain** · Free State Warriors (Provincial) · Mangaung Netball Team B
+
+---
+
+## 🛠 Tech Stack
+
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)
+![Microsoft Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoft-azure&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+---
+
+## 📌 Featured Projects
+
+| Project | What It Is | Stack |
+|---------|-----------|-------|
+| 🏋️ [CUT Athletiq](https://github.com/SgodoNkuna/cutathletiq) | Sports performance platform for CUT · POPIA-compliant | React · TypeScript · Supabase |
+| 🌐 [Portfolio](https://SgodoNkuna.github.io) | Personal CV & portfolio site | HTML · CSS · Three.js |
+| 🏢 [Lusandla HQ](https://github.com/SgodoNkuna/lusandla-digital-hq) | Digital agency project hub | Web Dev · Digital Marketing |
+
+---
+
+## 📊 What I'm Working On
+
+- 🚧 Shipping **CUT Athletiq** v1 to production
+- 📈 Growing **Lusandla Marketing** client base in the Free State
+- 🎓 Completing my **Extended National Diploma in IT** at CUT (2026)
+- ☁️ Deepening **Azure** skills post-AZ-900
+
+---
+
+## 📫 Contact
+
+🌐 [sgodankuna.github.io](https://SgodoNkuna.github.io) · 📧 lusandlamarketing@gmail.com · 📍 Bloemfontein, SA
+
+---
+
+> *"Building while studying. Graduating 2026."*
