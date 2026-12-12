@@ -5,7 +5,7 @@
 ---
 
 🏢 **Founder & Director** — [Lusandla Marketing (Pty) Ltd](https://SgodoNkuna.github.io) · Registered digital agency, Bloemfontein  
-🎓 **Extended National Diploma in IT** · Central University of Technology · Graduating 2026  
+🎓 **Diploma in Information Technology** · Central University of Technology · Completed 2026 · 13 distinctions · Graduation 14 April 2027  
 ☁️ **Microsoft Certified: Azure Fundamentals** · June 2026 · [Verify](https://learn.microsoft.com/api/credentials/share/en-us/Wisaninkunaa-5474/B3182BABC30C3F27?sharingId=FB1E93282AF57718)  
 💻 Built **CUT Athletiq** — sports performance platform for CUT's Sports Department  
 🏀 **CUT Basketball Captain** · Free State Warriors (Provincial) · Mangaung Netball Team B
@@ -30,6 +30,7 @@
 | Project | What It Is | Stack |
 |---------|-----------|-------|
 | 🏋️ [CUT Athletiq](https://github.com/SgodoNkuna/cutathletiq) | Sports performance platform for CUT · POPIA-compliant | React · TypeScript · Supabase |
+| 🔧 [Spanner](https://riese-auto-clinic.vercel.app) | Capstone: workshop booking, stock & invoicing system for Riese Auto-Clinic · Group Leader, team of 7 | Flutter · ASP.NET Core · Supabase |
 | 🌐 [Portfolio](https://SgodoNkuna.github.io) | Personal CV & portfolio site | HTML · CSS · Three.js |
 | 🏢 [Lusandla HQ](https://github.com/SgodoNkuna/lusandla-digital-hq) | Digital agency project hub | Web Dev · Digital Marketing |
 
@@ -39,15 +40,15 @@
 
 - 🚧 Shipping **CUT Athletiq** v1 to production
 - 📈 Growing **Lusandla Marketing** client base in the Free State
-- 🎓 Completing my **Extended National Diploma in IT** at CUT (2026)
+- 🎓 Open to **graduate programmes and junior developer / IT roles** from January 2027
 - ☁️ Deepening **Azure** skills post-AZ-900
 
 ---
 
 ## 📫 Contact
 
-🌐 [sgodankuna.github.io](https://SgodoNkuna.github.io) · 📧 lusandlamarketing@gmail.com · 📍 Bloemfontein, SA
+🌐 [sgodonkuna.github.io](https://SgodoNkuna.github.io) · 📧 lusandlamarketing@gmail.com · 📍 Bloemfontein, SA
 
 ---
 
-> *"Building while studying. Graduating 2026."*
+> *"Built while studying. Graduated 2026. Still building."*
