@@ -32,16 +32,16 @@
 | 🏋️ [CUT Athletiq](https://github.com/SgodoNkuna/cutathletiq) | Sports performance platform for CUT · POPIA-compliant | React · TypeScript · Supabase |
 | 🔧 [Spanner](https://riese-auto-clinic.vercel.app) | Capstone: workshop booking, stock & invoicing system for Riese Auto-Clinic · Group Leader, team of 7 | Flutter · ASP.NET Core · Supabase |
 | 🌐 [Portfolio](https://SgodoNkuna.github.io) | Personal CV & portfolio site | HTML · CSS · Three.js |
-| 🏢 [Lusandla HQ](https://github.com/SgodoNkuna/lusandla-digital-hq) | Digital agency project hub | Web Dev · Digital Marketing |
 
 ---
 
 ## 📊 What I'm Working On
 
-- 🚧 Shipping **CUT Athletiq** v1 to production
-- 📈 Growing **Lusandla Marketing** client base in the Free State
 - 🎓 Open to **graduate programmes and junior developer / IT roles** from January 2027
-- ☁️ Deepening **Azure** skills post-AZ-900
+- 🧾 Building a **medical-invoice switching (EDI) platform** under Lusandla Marketing
+- 🛡️ Building **NOCTURNE**, a gamified security-training terminal app for learning OSINT and defensive security
+- 🌐 Studying the **Cisco CCNA** course series (Oct 2026 – Feb 2027)
+- 📈 Growing **Lusandla Marketing**'s client base in the Free State
 
 ---
 
